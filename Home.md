@@ -12,3 +12,13 @@
 ```
 npm install --save-dev webpack-cli
 ```
+**安装到本地**
+```
+npm install --save-dev webpack 
+npm install --save-dev webpack@<version> 安装特定版本
+```
+
+**安装到全局**
+```
+npm install --global webpack
+```
